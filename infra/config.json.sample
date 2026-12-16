@@ -1,0 +1,7 @@
+{
+  "url": "https://home-assistant.example.com",
+  "bearer_token": "",
+  "debug": false,
+  "ssl_verify": true,
+  "ssl_client": []
+}

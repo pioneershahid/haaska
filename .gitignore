@@ -1,0 +1,27 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+
+# Lambda packages and secrets
+*.zip
+config.json
+lambda-config.json
+lambda-policy.json
+
+# Local credentials
+.env
+.env.*
+.local/
+.uv-cache/
+.uv-python/
+dist/
+__pycache__/
+.venv/
+.terraform.tfstate.lock.info
+crash*.log
+skill/account-linking.json
+skill/manifest.json

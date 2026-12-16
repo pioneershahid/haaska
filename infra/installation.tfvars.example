@@ -1,0 +1,6 @@
+aws_account_id = "000000000000"
+aws_region     = "eu-west-1"
+alexa_skill_id = "amzn1.ask.skill.REPLACE_WITH_YOUR_SKILL_ID"
+
+# For an existing function, set this to the Alexa invoke statement's current SID.
+# alexa_permission_sid = "AllowAlexaSmartHome"
